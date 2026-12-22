@@ -153,7 +153,7 @@ echo "::group::[+] Applied patches"
 
 
 log "Applying BBRv3 patch"
-apply_patch_file "$KERNEL_PATCHES/bbrv3/bbrv3.patch" || { error "BBRv3 patch failed"; exit 1; }
+# TEMP: BBRv3 disabled - apply_patch_file "$KERNEL_PATCHES/bbrv3/bbrv3.patch" || { error "BBRv3 patch failed"; exit 1; }
 
 
 if kernel_version_lt "$KERNEL_VERSION" "6.12"; then
