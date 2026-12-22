@@ -41,7 +41,7 @@ KERNEL_REPO="${KERNEL_REPO:-https://github.com/slymnguner/GKI-Duchamp-6.1}"
 if [ "$NH" = "true" ]; then
   KERNEL_BRANCH="GKID-NH"
 else
-  KERNEL_BRANCH="GKID-6.1"
+  KERNEL_BRANCH="gki-2026-12-r3"
 fi
 
 ANDROID_RELEASE="$(android_release_for_version "$KERNEL_VERSION")"
